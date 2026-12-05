@@ -17,7 +17,6 @@
 
 
 
-
 ###### <p align="center"> 99% accuracy ? Impressive... Congratulations...
 ###### <p align="center"> ***Your model may be a genius,*** Or...  ***your validation strategy may be.*** 👀
 ###### <p align="center"> Which splits? Which separation rule? What leakage was prevented? How much does the result actually vary?
